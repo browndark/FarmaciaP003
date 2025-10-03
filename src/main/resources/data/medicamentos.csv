@@ -1,0 +1,3 @@
+codigo;nome;descricao;principioAtivo;dataValidade;quantidadeEstoque;preco;controlado;fornecedorCnpj
+ABC1234;Paracetamol 750mg;Analgésico;Paracetamol;2026-05-01;100;12.50;false;12345678000199
+XYZ9876;Amoxicilina 500mg;Antibiótico;Amoxicilina;2025-12-15;50;22.90;true;99887766000155
